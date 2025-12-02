@@ -1,0 +1,34 @@
+<truonghoc>
+  <lophoc>
+    <malop>lop1</malop>
+    <phonghoc>105-A9</phonghoc>
+    <sinhvien masv="s1">
+      <hoten>Tram van tuan</hoten>
+      <diachi>Thhai binh</diachi>
+    </sinhvien>
+  </lophoc>
+  <lophoc>
+    <malop>l</malop>
+    <phonghoc>1</phonghoc>
+    <sinhvien masv="3">
+      <hoten>4</hoten>
+      <diachi>6</diachi>
+    </sinhvien>
+  </lophoc>
+  <lophoc>
+    <malop>1</malop>
+    <phonghoc>dsd</phonghoc>
+    <sinhvien masv="d">
+      <hoten>f</hoten>
+      <diachi>g</diachi>
+    </sinhvien>
+  </lophoc>
+  <lophoc>
+    <malop>dsd</malop>
+    <phonghoc>1</phonghoc>
+    <sinhvien masv="d1">
+      <hoten>f</hoten>
+      <diachi>g</diachi>
+    </sinhvien>
+  </lophoc>
+</truonghoc>

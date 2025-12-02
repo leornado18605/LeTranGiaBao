@@ -1,0 +1,11 @@
+D:\C#_Tx1\LeTranGiaBao_2023600496\bin\Debug\LeTranGiaBao_2023600496.exe.config
+D:\C#_Tx1\LeTranGiaBao_2023600496\bin\Debug\LeTranGiaBao_2023600496.exe
+D:\C#_Tx1\LeTranGiaBao_2023600496\bin\Debug\LeTranGiaBao_2023600496.pdb
+D:\C#_Tx1\LeTranGiaBao_2023600496\obj\Debug\LeTranGiaBao_2023600496.csproj.AssemblyReference.cache
+D:\C#_Tx1\LeTranGiaBao_2023600496\obj\Debug\LeTranGiaBao_2023600496.Form1.resources
+D:\C#_Tx1\LeTranGiaBao_2023600496\obj\Debug\LeTranGiaBao_2023600496.Properties.Resources.resources
+D:\C#_Tx1\LeTranGiaBao_2023600496\obj\Debug\LeTranGiaBao_2023600496.csproj.GenerateResource.cache
+D:\C#_Tx1\LeTranGiaBao_2023600496\obj\Debug\LeTranGiaBao_2023600496.csproj.CoreCompileInputs.cache
+D:\C#_Tx1\LeTranGiaBao_2023600496\obj\Debug\LeTranGiaBao_2023600496.exe
+D:\C#_Tx1\LeTranGiaBao_2023600496\obj\Debug\LeTranGiaBao_2023600496.pdb
+D:\C#_Tx1\LeTranGiaBao_2023600496\obj\Debug\LeTranGiaBao_2023600496.exe.config

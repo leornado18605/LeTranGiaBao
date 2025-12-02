@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#_Tx1\\LeTranGiaBao_2023600496\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A91F65E1-E37B-4533-8631-B204952609A2}|LeTranGiaBao_2023600496.csproj|d:\\c#_tx1\\letrangiabao_2023600496\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A91F65E1-E37B-4533-8631-B204952609A2}|LeTranGiaBao_2023600496.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A91F65E1-E37B-4533-8631-B204952609A2}|LeTranGiaBao_2023600496.csproj|d:\\c#_tx1\\letrangiabao_2023600496\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A91F65E1-E37B-4533-8631-B204952609A2}|LeTranGiaBao_2023600496.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A91F65E1-E37B-4533-8631-B204952609A2}|LeTranGiaBao_2023600496.csproj|d:\\c#_tx1\\letrangiabao_2023600496\\datautil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A91F65E1-E37B-4533-8631-B204952609A2}|LeTranGiaBao_2023600496.csproj|solutionrelative:datautil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A91F65E1-E37B-4533-8631-B204952609A2}|LeTranGiaBao_2023600496.csproj|d:\\c#_tx1\\letrangiabao_2023600496\\lophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A91F65E1-E37B-4533-8631-B204952609A2}|LeTranGiaBao_2023600496.csproj|solutionrelative:lophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\C#_Tx1\\LeTranGiaBao_2023600496\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\C#_Tx1\\LeTranGiaBao_2023600496\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAtwFgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:46:29.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataUtil.cs",
+              "DocumentMoniker": "D:\\C#_Tx1\\LeTranGiaBao_2023600496\\DataUtil.cs",
+              "RelativeDocumentMoniker": "DataUtil.cs",
+              "ToolTip": "D:\\C#_Tx1\\LeTranGiaBao_2023600496\\DataUtil.cs",
+              "RelativeToolTip": "DataUtil.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAwwHUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:24:10.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LopHoc.cs",
+              "DocumentMoniker": "D:\\C#_Tx1\\LeTranGiaBao_2023600496\\LopHoc.cs",
+              "RelativeDocumentMoniker": "LopHoc.cs",
+              "ToolTip": "D:\\C#_Tx1\\LeTranGiaBao_2023600496\\LopHoc.cs",
+              "RelativeToolTip": "LopHoc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:22:55.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\C#_Tx1\\LeTranGiaBao_2023600496\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\C#_Tx1\\LeTranGiaBao_2023600496\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:20:29.388Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
